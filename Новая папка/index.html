@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="ресторан, кафе, еда, кухня, доставка, Алматы">
+  <title>Atmosfera | Ресторан</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <nav class="header__nav">
+      <a href="#home" class="header__logo">Atmosfera</a>
+      <ul class="header__menu">
+        <li><a href="#home" class="header__link">Главная</a></li>
+        <li><a href="#about" class="header__link">О нас</a></li>
+        <li><a href="#team" class="header__link">Команда</a></li>
+        <li><a href="#menu" class="header__link">Меню</a></li>
+        <li><a href="#contact" class="header__link">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1 class="hero__title">Добро пожаловать в Atmosfera</h1>
+        <p class="hero__subtitle">Где вкус встречается с уютом</p>
+        <a href="#menu" class="hero__btn">Посмотреть меню</a>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about reveal">
+      <div class="about__content">
+        <h2 class="section__title">О нас</h2>
+        <p class="about__text">
+          Ресторан Atmosfera — это сочетание изысканной кухни и уютной атмосферы. Мы используем только свежие продукты и современные кулинарные техники.
+        </p>
+      </div>
+      <img src="img/about.jpg" alt="Интерьер ресторана" class="about__img">
+    </section>
+
+    <!-- ===== TEAM ===== -->
+    <section id="team" class="team reveal">
+      <h2 class="section__title">Наша команда</h2>
+      <div class="team__list">
+        <div class="team__member">
+          <img src="img/team1.jpg" alt="Шеф" class="team__photo">
+          <h3 class="team__name">Алексей Иванов</h3>
+          <p class="team__role">Шеф-повар</p>
+        </div>
+        <div class="team__member">
+          <img src="img/team2.jpg" alt="Бариста" class="team__photo">
+          <h3 class="team__name">Игорь Смирнов</h3>
+          <p class="team__role">Бариста</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section id="menu" class="menu reveal">
+      <h2 class="section__title">Меню</h2>
+      <table class="menu__table">
+        <tr>
+          <th>Блюдо</th>
+          <th>Цена</th>
+        </tr>
+        <tr>
+          <td>Стейк Нью-Йорк</td>
+          <td>8500 тг</td>
+        </tr>
+        <tr>
+          <td>Салат Цезарь</td>
+          <td>3000 тг</td>
+        </tr>
+        <tr>
+          <td>Чизкейк Нью-Йорк</td>
+          <td>2500 тг</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact reveal">
+      <h2 class="section__title">Связаться с нами</h2>
+      <form class="contact__form">
+        <input type="text" class="contact__input" placeholder="Ваше имя" required>
+        <input type="email" class="contact__input" placeholder="Email" required>
+        <textarea class="contact__textarea" placeholder="Ваше сообщение" required></textarea>
+        <button type="submit" class="contact__btn">Отправить</button>
+      </form>
+      <div class="contact__info">
+        <p>Мы в соцсетях:</p>
+        <a href="#">Instagram</a> | <a href="#">Facebook</a>
+      </div>
+      <div class="contact__map">
+        <iframe
+  src="https://www.youtube-nocookie.com/embed/z_KT0Ev6dvY?rel=0&modestbranding=1"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen>
+</iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Atmosfera. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
